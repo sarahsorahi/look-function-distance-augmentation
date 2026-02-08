@@ -1,7 +1,6 @@
-# look-function-distance-augmentation
-
 ## Project Structure
 
+```text
 look-function-distance-augmentation/
 ├── data/
 │   └── look_data.csv                # Original data (REAL + synthetic, untouched)
